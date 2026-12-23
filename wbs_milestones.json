@@ -1,0 +1,61 @@
+{
+  "member_name": "Varshitha",
+  "skillwallet_assignee": "varshitha6606",
+  "live_app_url": "http://18.61.33.185/",
+  "github_repo": "https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979",
+  "tasks": [
+    {
+      "milestone": "M1. Milestone 1: Web Application Development and UI Setup",
+      "task_id": "1.2",
+      "task_name": "React Frontend UI Development",
+      "status": "Review",
+      "assignee": "varshitha6606",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "1.2_React_Frontend_UI_Development",
+      "ready_zip": "Ready_Zips/1.2_React_Frontend_UI_Development.zip",
+      "files": [
+        "frontend/index.html",
+        "frontend/package-lock.json",
+        "frontend/package.json",
+        "frontend/postcss.config.js",
+        "frontend/src/App.jsx",
+        "frontend/src/api/client.js",
+        "frontend/src/components/Navbar.jsx",
+        "frontend/src/components/ProtectedRoute.jsx",
+        "frontend/src/context/AuthContext.jsx",
+        "frontend/src/context/CartContext.jsx",
+        "frontend/src/index.css",
+        "frontend/src/main.jsx",
+        "frontend/src/pages/CartPage.jsx",
+        "frontend/src/pages/DeliveryDashboardPage.jsx",
+        "frontend/src/pages/LoginPage.jsx",
+        "frontend/src/pages/OrdersPage.jsx",
+        "frontend/src/pages/RestaurantDashboardPage.jsx",
+        "frontend/src/pages/RestaurantMenuPage.jsx",
+        "frontend/src/pages/RestaurantsPage.jsx",
+        "frontend/src/pages/SignupPage.jsx",
+        "frontend/tailwind.config.js",
+        "frontend/vite.config.js"
+      ]
+    },
+    {
+      "milestone": "M5. Milestone 5: Deployment Using EC2",
+      "task_id": "5.1",
+      "task_name": "Environment Setup on EC2",
+      "status": "Review",
+      "assignee": "varshitha6606",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "5.1_Environment_Setup_on_EC2",
+      "ready_zip": "Ready_Zips/5.1_Environment_Setup_on_EC2.zip",
+      "files": [
+        ".env.example",
+        "cloudwatch-agent-config.json",
+        "deployment_details.md",
+        "requirements.txt",
+        "setup-ubuntu.sh"
+      ]
+    }
+  ]
+}

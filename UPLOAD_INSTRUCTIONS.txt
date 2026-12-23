@@ -1,0 +1,25 @@
+SkillWallet WBS Upload Instructions — Varshitha (varshitha6606)
+===============================================================
+
+How to upload on SkillWallet:
+1. Log in to SkillWallet and open our project.
+2. Go to the "WBS" tab.
+3. Find your two tasks listed below.
+4. Click each task (or its upload / resources section) and upload the matching files.
+   - If SkillWallet lets you upload multiple files: upload everything inside the task folder.
+   - If SkillWallet only allows a single file upload: upload the matching .zip from Ready_Zips/.
+5. Change the task STATUS from "To Do" to "Completed" (or "Done" / "In Review" once uploaded).
+
+Your Tasks:
+1) M1 -> 1.2. React Frontend UI Development
+   - Folder: 1.2_React_Frontend_UI_Development/
+   - Zip:    Ready_Zips/1.2_React_Frontend_UI_Development.zip
+   - Contains: Complete React + Vite + Tailwind CSS frontend source code (pages, components, contexts, API client, configs — excludes node_modules/dist)
+
+2) M5 -> 5.1. Environment Setup on EC2
+   - Folder: 5.1_Environment_Setup_on_EC2/
+   - Zip:    Ready_Zips/5.1_Environment_Setup_on_EC2.zip
+   - Contains: setup-ubuntu.sh, cloudwatch-agent-config.json, requirements.txt, .env.example, deployment_details.md
+
+Live App URL (if asked): http://18.61.33.185/
+GitHub Repo: https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979
