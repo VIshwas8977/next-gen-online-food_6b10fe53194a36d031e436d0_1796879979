@@ -1,0 +1,159 @@
+{
+  "info": {
+    "name": "Food Delivery Platform API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:5000" },
+    { "key": "token", "value": "" },
+    { "key": "restaurantId", "value": "rest-spice-hub" },
+    { "key": "itemId", "value": "" },
+    { "key": "orderId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Auth - Register",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"test@example.com\",\n  \"password\": \"password123\",\n  \"phone\": \"9876543210\",\n  \"role\": \"customer\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"customer@fooddelivery.local\",\n  \"password\": \"password123\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Auth - Current User",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/auth/me"
+      }
+    },
+    {
+      "name": "Restaurants - List All",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/restaurants"
+      }
+    },
+    {
+      "name": "Restaurants - Create (Restaurant Role)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/restaurants",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"New Kitchen\",\n  \"address\": \"Madhapur, Hyderabad\",\n  \"cuisine\": \"South Indian\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Menu - List Items",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/restaurants/{{restaurantId}}/menu"
+      }
+    },
+    {
+      "name": "Menu - Add Item (Restaurant Role)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/restaurants/{{restaurantId}}/menu",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Veg Pulao\",\n  \"price\": 180,\n  \"category\": \"Main Course\",\n  \"available\": true\n}"
+        }
+      }
+    },
+    {
+      "name": "Menu - Update Item (Restaurant Role)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/restaurants/{{restaurantId}}/menu/{{itemId}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"available\": false\n}"
+        }
+      }
+    },
+    {
+      "name": "Menu - Delete Item (Restaurant Role)",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/restaurants/{{restaurantId}}/menu/{{itemId}}"
+      }
+    },
+    {
+      "name": "Orders - Place Order (Customer Role)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/orders",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"restaurant_id\": \"{{restaurantId}}\",\n  \"delivery_address\": \"12 MG Road, Hyderabad\",\n  \"items\": [\n    { \"item_id\": \"item-sh-1\", \"name\": \"Paneer Butter Masala\", \"price\": 240, \"quantity\": 1 }\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "Orders - List My Orders",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }],
+        "url": "{{baseUrl}}/api/orders"
+      }
+    },
+    {
+      "name": "Orders - Update Status",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "url": "{{baseUrl}}/api/orders/{{orderId}}/status",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"PREPARING\"\n}"
+        }
+      }
+    }
+  ]
+}
