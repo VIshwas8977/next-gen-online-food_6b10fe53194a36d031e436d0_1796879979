@@ -1,0 +1,32 @@
+{
+  "InstanceProfile": {
+    "Path": "/",
+    "InstanceProfileName": "FoodDeliveryEC2InstanceProfile",
+    "InstanceProfileId": "AIPAVE2ZMBHLBIRAC2ZYH",
+    "Arn": "arn:aws:iam::353985366486:instance-profile/FoodDeliveryEC2InstanceProfile",
+    "CreateDate": "2026-12-09T17:25:49+00:00",
+    "Roles": [
+      {
+        "Path": "/",
+        "RoleName": "FoodDeliveryEC2Role",
+        "RoleId": "AROAVE2ZMBHLDQAVZ7Y36",
+        "Arn": "arn:aws:iam::353985366486:role/FoodDeliveryEC2Role",
+        "CreateDate": "2026-12-09T17:25:41+00:00",
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Sid": "AllowEC2AssumeRole",
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "ec2.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole"
+            }
+          ]
+        }
+      }
+    ],
+    "Tags": []
+  }
+}

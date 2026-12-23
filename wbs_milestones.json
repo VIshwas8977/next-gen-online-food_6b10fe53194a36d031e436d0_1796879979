@@ -1,0 +1,46 @@
+{
+  "member_name": "Vishwas B S",
+  "skillwallet_assignee": "Vishwas B S",
+  "live_app_url": "http://18.61.33.185/",
+  "github_repo": "https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979",
+  "tasks": [
+    {
+      "milestone": "M4. Milestone 4: IAM Role Setup and EC2 Instance Configuration",
+      "task_id": "4.1",
+      "task_name": "IAM Role and Policy Configuration",
+      "status": "Review",
+      "assignee": "Vishwas B S",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "4.1_IAM_Role_and_Policy_Configuration",
+      "ready_zip": "Ready_Zips/4.1_IAM_Role_and_Policy_Configuration.zip",
+      "files": [
+        "deployed-exports/FoodDeliveryAppPolicy.json",
+        "deployed-exports/FoodDeliveryEC2InstanceProfile.json",
+        "deployed-exports/FoodDeliveryEC2Role.json",
+        "ec2-trust-policy.json",
+        "food-delivery-app-policy.json",
+        "setup-aws-iam-sns.sh"
+      ]
+    },
+    {
+      "milestone": "M4. Milestone 4: IAM Role Setup and EC2 Instance Configuration",
+      "task_id": "4.2",
+      "task_name": "EC2 Instance Provisioning",
+      "status": "Review",
+      "assignee": "Vishwas B S",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "4.2_EC2_Instance_Provisioning",
+      "ready_zip": "Ready_Zips/4.2_EC2_Instance_Provisioning.zip",
+      "files": [
+        "IAM-Policies-and-EC2-Provisioning-Guide.pdf",
+        "cloudwatch-agent-config.json",
+        "create-alarms.sh",
+        "infra_README.md",
+        "provisioning_guide.md",
+        "setup-ubuntu.sh"
+      ]
+    }
+  ]
+}
