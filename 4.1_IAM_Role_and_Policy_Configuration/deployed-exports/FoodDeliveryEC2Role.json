@@ -1,0 +1,29 @@
+{
+  "Role": {
+    "Path": "/",
+    "RoleName": "FoodDeliveryEC2Role",
+    "RoleId": "AROAVE2ZMBHLDQAVZ7Y36",
+    "Arn": "arn:aws:iam::353985366486:role/FoodDeliveryEC2Role",
+    "CreateDate": "2026-12-09T17:25:41+00:00",
+    "AssumeRolePolicyDocument": {
+      "Version": "2012-10-17",
+      "Statement": [
+        {
+          "Sid": "AllowEC2AssumeRole",
+          "Effect": "Allow",
+          "Principal": {
+            "Service": "ec2.amazonaws.com"
+          },
+          "Action": "sts:AssumeRole"
+        }
+      ]
+    },
+    "Description": "EC2 role for Food Delivery Platform backend",
+    "MaxSessionDuration": 3600,
+    "MaxSigninSessionDuration": 3600,
+    "RoleLastUsed": {
+      "LastUsedDate": "2026-12-10T05:29:05+00:00",
+      "Region": "ap-south-2"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+SkillWallet WBS Upload Instructions — Vishwas B S (Team Leader)
+===============================================================
+
+How to upload on SkillWallet:
+1. Log in to SkillWallet and open our project.
+2. Go to the "WBS" tab.
+3. Find your two tasks listed below.
+4. Click each task (or its upload / resources section) and upload the matching files.
+   - If SkillWallet lets you upload multiple files: upload everything inside the task folder.
+   - If SkillWallet only allows a single file upload: upload the matching .zip from Ready_Zips/.
+5. Change the task STATUS from "To Do" to "Completed" (or "Done" / "In Review" once uploaded).
+
+Your Tasks:
+1) M4 -> 4.1. IAM Role and Policy Configuration
+   - Folder: 4.1_IAM_Role_and_Policy_Configuration/
+   - Zip:    Ready_Zips/4.1_IAM_Role_and_Policy_Configuration.zip
+   - Contains: ec2-trust-policy.json, food-delivery-app-policy.json, setup-aws-iam-sns.sh, deployed-exports/ (FoodDeliveryAppPolicy.json, FoodDeliveryEC2Role.json, FoodDeliveryEC2InstanceProfile.json)
+
+2) M4 -> 4.2. EC2 Instance Provisioning
+   - Folder: 4.2_EC2_Instance_Provisioning/
+   - Zip:    Ready_Zips/4.2_EC2_Instance_Provisioning.zip
+   - Contains: provisioning_guide.md, IAM-Policies-and-EC2-Provisioning-Guide.pdf, setup-ubuntu.sh, cloudwatch-agent-config.json, create-alarms.sh, infra_README.md
+
+NOTE: The private SSH key (food-delivery-key.pem) was intentionally EXCLUDED for security. Never upload or share .pem files.
+
+Live App URL (if asked): http://18.61.33.185/
+GitHub Repo: https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979
