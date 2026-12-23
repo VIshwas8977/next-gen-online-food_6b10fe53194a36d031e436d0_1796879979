@@ -1,0 +1,43 @@
+{
+  "member_name": "Anusha",
+  "skillwallet_assignee": "anushkareddyk",
+  "live_app_url": "http://18.61.33.185/",
+  "github_repo": "https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979",
+  "tasks": [
+    {
+      "milestone": "M2. Milestone 2: DynamoDB Database Creation and Setup",
+      "task_id": "2.1",
+      "task_name": "DynamoDB Table Provisioning",
+      "status": "Review",
+      "assignee": "anushkareddyk",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "2.1_DynamoDB_Table_Provisioning",
+      "ready_zip": "Ready_Zips/2.1_DynamoDB_Table_Provisioning.zip",
+      "files": [
+        "create-alarms.sh",
+        "create_tables.py",
+        "dynamodb_tables_schema.json",
+        "schema_overview.md",
+        "seed_data.py"
+      ]
+    },
+    {
+      "milestone": "M3. Milestone 3: SNS Notification Setup",
+      "task_id": "3.1",
+      "task_name": "SNS Topic Configuration",
+      "status": "Review",
+      "assignee": "anushkareddyk",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "3.1_SNS_Topic_Configuration",
+      "ready_zip": "Ready_Zips/3.1_SNS_Topic_Configuration.zip",
+      "files": [
+        "aws_clients.py",
+        "setup-aws-iam-sns.sh",
+        "sns_helper.py",
+        "sns_setup.md"
+      ]
+    }
+  ]
+}

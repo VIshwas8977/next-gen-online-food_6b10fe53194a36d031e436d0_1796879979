@@ -1,0 +1,25 @@
+SkillWallet WBS Upload Instructions — Anusha (anushkareddyk)
+============================================================
+
+How to upload on SkillWallet:
+1. Log in to SkillWallet and open our project.
+2. Go to the "WBS" tab.
+3. Find your two tasks listed below.
+4. Click each task (or its upload / resources section) and upload the matching files.
+   - If SkillWallet lets you upload multiple files: upload everything inside the task folder.
+   - If SkillWallet only allows a single file upload: upload the matching .zip from Ready_Zips/.
+5. Change the task STATUS from "To Do" to "Completed" (or "Done" / "In Review" once uploaded).
+
+Your Tasks:
+1) M2 -> 2.1. DynamoDB Table Provisioning
+   - Folder: 2.1_DynamoDB_Table_Provisioning/
+   - Zip:    Ready_Zips/2.1_DynamoDB_Table_Provisioning.zip
+   - Contains: create_tables.py, seed_data.py, schema_overview.md, create-alarms.sh
+
+2) M3 -> 3.1. SNS Topic Configuration
+   - Folder: 3.1_SNS_Topic_Configuration/
+   - Zip:    Ready_Zips/3.1_SNS_Topic_Configuration.zip
+   - Contains: aws_clients.py, sns_helper.py, sns_setup.md, setup-aws-iam-sns.sh
+
+Live App URL (if asked): http://18.61.33.185/
+GitHub Repo: https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979
