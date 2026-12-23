@@ -1,0 +1,249 @@
+{
+  "region": "ap-south-2",
+  "tables": [
+    {
+      "TableName": "FoodDelivery_Users",
+      "KeySchema": [
+        {
+          "AttributeName": "user_id",
+          "KeyType": "HASH"
+        }
+      ],
+      "AttributeDefinitions": [
+        {
+          "AttributeName": "user_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "email",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [
+        {
+          "IndexName": "email-index",
+          "KeySchema": [
+            {
+              "AttributeName": "email",
+              "KeyType": "HASH"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        }
+      ],
+      "BillingMode": "PAY_PER_REQUEST"
+    },
+    {
+      "TableName": "FoodDelivery_Restaurants",
+      "KeySchema": [
+        {
+          "AttributeName": "restaurant_id",
+          "KeyType": "HASH"
+        }
+      ],
+      "AttributeDefinitions": [
+        {
+          "AttributeName": "restaurant_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "owner_id",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [
+        {
+          "IndexName": "owner-index",
+          "KeySchema": [
+            {
+              "AttributeName": "owner_id",
+              "KeyType": "HASH"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        }
+      ],
+      "BillingMode": "PAY_PER_REQUEST"
+    },
+    {
+      "TableName": "FoodDelivery_MenuItems",
+      "KeySchema": [
+        {
+          "AttributeName": "restaurant_id",
+          "KeyType": "HASH"
+        },
+        {
+          "AttributeName": "item_id",
+          "KeyType": "RANGE"
+        }
+      ],
+      "AttributeDefinitions": [
+        {
+          "AttributeName": "restaurant_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "item_id",
+          "AttributeType": "S"
+        }
+      ],
+      "BillingMode": "PAY_PER_REQUEST"
+    },
+    {
+      "TableName": "FoodDelivery_Orders",
+      "KeySchema": [
+        {
+          "AttributeName": "order_id",
+          "KeyType": "HASH"
+        }
+      ],
+      "AttributeDefinitions": [
+        {
+          "AttributeName": "order_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "customer_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "restaurant_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "rider_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "status",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "timestamp",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [
+        {
+          "IndexName": "customer-orders-index",
+          "KeySchema": [
+            {
+              "AttributeName": "customer_id",
+              "KeyType": "HASH"
+            },
+            {
+              "AttributeName": "timestamp",
+              "KeyType": "RANGE"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        },
+        {
+          "IndexName": "restaurant-orders-index",
+          "KeySchema": [
+            {
+              "AttributeName": "restaurant_id",
+              "KeyType": "HASH"
+            },
+            {
+              "AttributeName": "timestamp",
+              "KeyType": "RANGE"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        },
+        {
+          "IndexName": "status-orders-index",
+          "KeySchema": [
+            {
+              "AttributeName": "status",
+              "KeyType": "HASH"
+            },
+            {
+              "AttributeName": "timestamp",
+              "KeyType": "RANGE"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        },
+        {
+          "IndexName": "rider-orders-index",
+          "KeySchema": [
+            {
+              "AttributeName": "rider_id",
+              "KeyType": "HASH"
+            },
+            {
+              "AttributeName": "timestamp",
+              "KeyType": "RANGE"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        }
+      ],
+      "BillingMode": "PAY_PER_REQUEST"
+    },
+    {
+      "TableName": "FoodDelivery_Deliveries",
+      "KeySchema": [
+        {
+          "AttributeName": "delivery_id",
+          "KeyType": "HASH"
+        }
+      ],
+      "AttributeDefinitions": [
+        {
+          "AttributeName": "delivery_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "order_id",
+          "AttributeType": "S"
+        },
+        {
+          "AttributeName": "rider_id",
+          "AttributeType": "S"
+        }
+      ],
+      "GlobalSecondaryIndexes": [
+        {
+          "IndexName": "order-delivery-index",
+          "KeySchema": [
+            {
+              "AttributeName": "order_id",
+              "KeyType": "HASH"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        },
+        {
+          "IndexName": "rider-deliveries-index",
+          "KeySchema": [
+            {
+              "AttributeName": "rider_id",
+              "KeyType": "HASH"
+            }
+          ],
+          "Projection": {
+            "ProjectionType": "ALL"
+          }
+        }
+      ],
+      "BillingMode": "PAY_PER_REQUEST"
+    }
+  ]
+}
