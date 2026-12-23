@@ -1,0 +1,47 @@
+{
+  "member_name": "Kavya",
+  "skillwallet_assignee": "kavyahbalegar",
+  "live_app_url": "http://18.61.33.185/",
+  "github_repo": "https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979",
+  "tasks": [
+    {
+      "milestone": "M6. Milestone 6: Testing, Git Submission, and Review",
+      "task_id": "6.1",
+      "task_name": "End-to-End System Testing",
+      "status": "Review",
+      "assignee": "kavyahbalegar",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "6.1_End_to_End_System_Testing",
+      "ready_zip": "Ready_Zips/6.1_End_to_End_System_Testing.zip",
+      "files": [
+        "FoodDelivery.postman_collection.json",
+        "qa/e2e_smoke.py",
+        "qa/load_test_results.txt",
+        "qa/locustfile.py",
+        "qa/run_ab.sh",
+        "tests/test_api.py",
+        "tests/test_auth.py"
+      ]
+    },
+    {
+      "milestone": "M6. Milestone 6: Testing, Git Submission, and Review",
+      "task_id": "6.2",
+      "task_name": "Final Documentation and Repository Submission",
+      "status": "Review",
+      "assignee": "kavyahbalegar",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "6.2_Final_Documentation_and_Repository_Submission",
+      "ready_zip": "Ready_Zips/6.2_Final_Documentation_and_Repository_Submission.zip",
+      "files": [
+        "CONTRIBUTORS.md",
+        "Food-Delivery-Platform-Progress.pdf",
+        "Project_Report.md",
+        "Project_Report.pdf",
+        "README.md",
+        "skillwallet-submission-guide.md"
+      ]
+    }
+  ]
+}

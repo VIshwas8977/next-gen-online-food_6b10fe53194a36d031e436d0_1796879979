@@ -1,0 +1,37 @@
+# Food Delivery Platform - Test Results
+
+## 1. Unit Tests (`pytest`)
+
+Ran against `backend/tests/test_auth.py` and `backend/tests/test_api.py` (with mocked DynamoDB tables and SNS hooks):
+
+- `test_menu_and_order_lifecycle`: PASSED
+- `test_health`: PASSED
+- `test_auth_and_roles`: PASSED
+- Total: 3 passed in 3.38s
+
+## 2. Live End-to-End Smoke Test (`qa/e2e_smoke.py`)
+
+Target: `http://18.61.33.185`
+
+- Checked `/api/health` -> `200 OK`
+- Registered `restaurant`, `customer`, and `delivery` users
+- Created restaurant and menu item
+- Placed order as customer -> `PLACED`
+- Updated status as restaurant -> `PREPARING`
+- Updated status as delivery partner -> `PICKED_UP` -> `DELIVERED`
+- Result: `E2E smoke test passed on http://18.61.33.185 (order b78de84a-02a4-4cfc-a15c-7ca527d2973e -> DELIVERED)`
+
+## 3. Load Testing (`ab -n 500 -c 25`)
+
+### `/api/health`
+- Complete requests: 500
+- Failed requests: 0
+- Requests per second: 2222.19 req/sec
+- Mean latency: 11.250 ms (max 16 ms)
+
+### `/api/restaurants` (DynamoDB scan via Gunicorn + Nginx)
+- Complete requests: 500
+- Failed requests: 0
+- Requests per second: 392.99 req/sec
+- Mean latency: 63.615 ms (max 128 ms)
+- DynamoDB throttling events: 0
