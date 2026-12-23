@@ -1,0 +1,43 @@
+{
+  "member_name": "Aisha",
+  "skillwallet_assignee": "aishasaisha139",
+  "live_app_url": "http://18.61.33.185/",
+  "github_repo": "https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979",
+  "tasks": [
+    {
+      "milestone": "M2. Milestone 2: DynamoDB Database Creation and Setup",
+      "task_id": "2.2",
+      "task_name": "Flask-DynamoDB Data Access Layer",
+      "status": "Review",
+      "assignee": "aishasaisha139",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "2.2_Flask_DynamoDB_Data_Access_Layer",
+      "ready_zip": "Ready_Zips/2.2_Flask_DynamoDB_Data_Access_Layer.zip",
+      "files": [
+        "FoodDelivery.postman_collection.json",
+        "aws_clients.py",
+        "routes/menu.py",
+        "routes/orders.py",
+        "routes/users.py"
+      ]
+    },
+    {
+      "milestone": "M3. Milestone 3: SNS Notification Setup",
+      "task_id": "3.2",
+      "task_name": "Backend Notification Trigger Integration",
+      "status": "Review",
+      "assignee": "aishasaisha139",
+      "start_date": "Dec 10",
+      "due_date": "Dec 24",
+      "task_folder": "3.2_Backend_Notification_Trigger_Integration",
+      "ready_zip": "Ready_Zips/3.2_Backend_Notification_Trigger_Integration.zip",
+      "files": [
+        "orders.py",
+        "sns_helper.py",
+        "sns_setup.md",
+        "test_api.py"
+      ]
+    }
+  ]
+}

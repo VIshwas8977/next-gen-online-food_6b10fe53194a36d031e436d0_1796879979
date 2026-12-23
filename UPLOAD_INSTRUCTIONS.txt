@@ -1,0 +1,25 @@
+SkillWallet WBS Upload Instructions — Aisha (aishasaisha139)
+============================================================
+
+How to upload on SkillWallet:
+1. Log in to SkillWallet and open our project.
+2. Go to the "WBS" tab.
+3. Find your two tasks listed below.
+4. Click each task (or its upload / resources section) and upload the matching files.
+   - If SkillWallet lets you upload multiple files: upload everything inside the task folder.
+   - If SkillWallet only allows a single file upload: upload the matching .zip from Ready_Zips/.
+5. Change the task STATUS from "To Do" to "Completed" (or "Done" / "In Review" once uploaded).
+
+Your Tasks:
+1) M2 -> 2.2. Flask-DynamoDB Data Access Layer
+   - Folder: 2.2_Flask_DynamoDB_Data_Access_Layer/
+   - Zip:    Ready_Zips/2.2_Flask_DynamoDB_Data_Access_Layer.zip
+   - Contains: aws_clients.py, routes/ (menu.py, orders.py, users.py), FoodDelivery.postman_collection.json
+
+2) M3 -> 3.2. Backend Notification Trigger Integration
+   - Folder: 3.2_Backend_Notification_Trigger_Integration/
+   - Zip:    Ready_Zips/3.2_Backend_Notification_Trigger_Integration.zip
+   - Contains: sns_helper.py, orders.py (with SNS triggers), sns_setup.md, test_api.py
+
+Live App URL (if asked): http://18.61.33.185/
+GitHub Repo: https://github.com/VIshwas8977/next-gen-online-food_6b10fe53194a36d031e436d0_1796879979
